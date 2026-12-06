@@ -3,7 +3,9 @@
 
 This web app started as a team project at Business College Helsinki. I decided to finish it on my own, keeping the parts I built and adding new features myself. The app is about discovering and managing local events all around Finland. Users can explore, add, edit and delete events, with all changes saved to a database/localstorage. It has several other features like newsletter signup, contact form, dark mode, weather info, maps for event locations, read more button, calendar view and multiple ways to search or sort events. 
 
-The local version of app displays events from Laravel backend and MySQL database. Deployed version from frontend with changes and new events being saved into localstorage. 
+
+## Two modes 
+On the local version events come from Laravel backend + MySQL and changes are saved to MySQL. On deployed version tickets display from frontend and changes are saved to localstorage. 
 
 <br></br>
 
@@ -12,6 +14,12 @@ The local version of app displays events from Laravel backend and MySQL database
 
 ## 🌐 Live Demo
 [**Events App on Vercel**](https://events-app-git-main-beniittas-projects.vercel.app/)
+
+## ☁️ Deployment
+ 
+- **Frontend:** Vercel
+- **Backend API:** Render
+- **Database:** Aiven (MySQL)
 
 
 ## 🚀 Features
@@ -37,21 +45,10 @@ The local version of app displays events from Laravel backend and MySQL database
 ______________________
 
 ## 🛠️ Tech Stack
-### 🖥️  Frontend
-* React
-* CSS
-* Vercel
-* Google Maps
-* Mailjet
-* Formspree
-* FullCalendar
 
-### 🖥️ Backend
-* Laravel 
-* MySQL
-* Render
-* Aiven
-* Mailjet
+**Frontend:** React, JavaScript, Vite, CSS, Axios, FullCalendar, React Spinners, Google Maps, Formspree
+ 
+**Backend:** Laravel, PHP, MySQL, Mailjet
 
 ________
 
@@ -106,3 +103,9 @@ After run:
 * npm install react-scroll-to-top
 * npm install @fullcalendar/react @fullcalendar/daygrid
 * npm install @fullcalendar/timegrid @fullcalendar/interaction
+
+## 📚 What I Learned
+ 
+- Connecting a React frontend to a Laravel API, including CORS and environment variables
+- Deploying a full-stack app across Vercel, Render and Aiven
+- Working with several third-party APIs (weather, maps, Mailjet, Formspree)
