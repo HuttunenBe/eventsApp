@@ -24,20 +24,20 @@ On the local version events come from Laravel backend + MySQL and changes are sa
 
 ## 🚀 Features
 
-* ☁️ Weather Display – Real time weather information for event locations via API 
-* 📍 Google Maps Integration – Display event locations on Google Maps.
-* 📩 Contact Form – Allow users to send messages.
-* 📧 Newsletter Signup – With Mailjet newsletter API
-* 🔍 Search & Filter – Find events by name location or category  
-*  🗓️ Calendar & List Views – Switch between calendar or list layout  
-*  🧠 Sorting – Sort by price or name (A–Z Z–A)  
-*  🖼️ Event Details – View full details add edit and delete events  
-*  🌗 Dark & Light Mode – Toggle theme. Saved in local storage  
-*  ⭐ Favorite Events – Save favorites locally in local storage
-*  📱 Mobile-Friendly Design – Responsive layout
-*   📜 Back to Top Button – Easy scroll back
-*   🎠 Popular Events Slider – Scrollable slider for popular events
-* ⏳ Loading Indicators – On multiple pages using React Spinners
+*  Weather Display – Real time weather information for event locations via API 
+*  Google Maps Integration – Display event locations on Google Maps.
+*  Contact Form – Allow users to send messages.
+*  Newsletter Signup – With Mailjet newsletter API
+*  Search & Filter – Find events by name location or category  
+*  Calendar & List Views – Switch between calendar or list layout  
+*  Sorting – Sort by price or name (A–Z Z–A)  
+*  Event Details – View full details add edit and delete events  
+*  Dark & Light Mode – Toggle theme. Saved in local storage  
+*  Favorite Events – Save favorites locally in local storage
+*  Mobile-Friendly Design – Responsive layout
+*   Back to Top Button – Easy scroll back
+*   Popular Events Slider – Scrollable slider for popular events
+* Loading Indicators – On multiple pages using React Spinners
 
   
 
