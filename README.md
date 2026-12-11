@@ -13,7 +13,7 @@ On the local version events come from Laravel backend + MySQL and changes are sa
 
 
 ## 🌐 Live Demo
-[**Events App on Vercel**](https://events-app-git-main-beniittas-projects.vercel.app/)
+[**Events App on Vercel**](https://events-app-2026.vercel.app/)
 
 ## ☁️ Deployment
  
