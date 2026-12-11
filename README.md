@@ -106,6 +106,6 @@ After run:
 
 ## 📚 What I Learned
  
-- Connecting a React frontend to a Laravel API, including CORS and environment variables
-- Deploying a full-stack app across Vercel, Render and Aiven
-- Working with several third-party APIs (weather, maps, Mailjet, Formspree)
+- Connecting a React frontend to a Laravel API
+- Deploying a full-stack app with Vercel, Render and Aiven
+- Working with third-party APIs (weather, maps, Mailjet, Formspree)
